@@ -1,3 +1,5 @@
+* Project: E-commerce Sales Analysis Author: Prasanna
+ Goal: Analyzing customer behavior and product performance for 2025. */
 
  -- 1. Database and Table Setup 
 CREATE TABLE orders ( 
